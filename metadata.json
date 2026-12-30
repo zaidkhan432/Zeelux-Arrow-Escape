@@ -1,0 +1,6 @@
+{
+  "name": "ZeeLux Arrow Escape",
+  "description": "Modern 2D arrow-clearing puzzle game with large progressively challenging boards, smooth directional exit animations, undo, hints, confetti achievements, and full offline play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

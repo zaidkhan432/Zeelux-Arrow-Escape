@@ -1,0 +1,56 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/*.apk
+release/*.aab
+.build-outputs/
+
+# Gradle / Kotlin caches
+.gradle/
+.kotlin/
+build/
+/build
+app/build/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local configuration & Android Studio
+local.properties
+/local.properties
+*.iml
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.idea/
+.android-preview/
+
+# Secrets, environment files & signing keystores (NEVER commit these)
+.env
+.env.local
+.env.*.local
+!.env.example
+*.jks
+*.keystore
+debug.keystore
+debug.keystore.base64
+my-upload-key.jks
+google-services.json
+firebase-applet-config.json
+service-account*.json
+
+# AI Studio internal workspace files
+.aistudio/
+
+# OS metadata
+.DS_Store
+Thumbs.db
